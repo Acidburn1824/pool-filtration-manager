@@ -1,0 +1,6 @@
+{
+  "name": "Pool Filtration Manager",
+  "render_readme": true,
+  "domains": ["switch", "sensor"],
+  "homeassistant": "2024.1.0"
+}
