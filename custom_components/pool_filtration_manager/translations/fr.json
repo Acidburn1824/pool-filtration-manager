@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configuration de la filtration piscine",
+        "description": "Configurez votre système de filtration automatique",
+        "data": {
+          "water_temp_sensor": "Capteur de température de l'eau",
+          "outdoor_temp_sensor": "Capteur de température extérieure (optionnel)",
+          "pump_switch": "Switch de la pompe",
+          "off_peak_start": "Début des heures creuses",
+          "off_peak_end": "Fin des heures creuses",
+          "priority_off_peak": "Priorité heures creuses (%)",
+          "min_filtration_time": "Temps minimum de filtration (h)",
+          "max_filtration_time": "Temps maximum de filtration (h)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de se connecter",
+      "invalid_auth": "Authentification invalide",
+      "unknown": "Erreur inconnue"
+    },
+    "abort": {
+      "already_configured": "Cette intégration est déjà configurée"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options de filtration",
+        "description": "Modifiez les paramètres de filtration",
+        "data": {
+          "off_peak_start": "Début des heures creuses",
+          "off_peak_end": "Fin des heures creuses",
+          "priority_off_peak": "Priorité heures creuses (%)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "automatic_filtration": {
+        "name": "Filtration automatique"
+      }
+    },
+    "sensor": {
+      "required_filtration_time": {
+        "name": "Temps de filtration requis"
+      }
+    }
+  }
+}

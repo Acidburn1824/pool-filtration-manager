@@ -1,0 +1,13 @@
+{
+  "domain": "pool_filtration_manager",
+  "name": "Pool Filtration Manager",
+  "codeowners": ["@yourusername"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/yourusername/pool_filtration_manager",
+  "integration_type": "device",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/yourusername/pool_filtration_manager/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
